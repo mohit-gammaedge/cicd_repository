@@ -12,4 +12,10 @@ describe('API', () => {
     const res = await request(app).get('/');
     expect(res.text).toContain('Hello');
   });
+
+  it('GET /about works', async () => {
+  const res = await request(app).get('/about');
+  expect(res.statusCode).toBe(200);
 });
+});
+
