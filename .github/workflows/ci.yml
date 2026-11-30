@@ -71,7 +71,7 @@ jobs:
         run: npm test
 
       - name: Package app
-        run: tar -czf app.tar.gz --exclude=node_modules --exclude=.git --exclude=app.tar.gz .
+        run: tar -czf app.tar.gz app.js server.js package.json package-lock.json
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
